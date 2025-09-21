@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Gianfranco Grenier - Web Developer" data-es="Gianfranco Grenier - Desarrollador Web">Gianfranco
+        Grenier - Web Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home" data-en="Gianfranco Grenier" data-es="Gianfranco Grenier">Gianfranco Grenier</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link" data-en="Home" data-es="Inicio">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-en="About" data-es="Acerca de">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link" data-en="Projects" data-es="Proyectos">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link" data-en="Experience" data-es="Experiencia">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-en="Contact" data-es="Contacto">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-controls">
+                <button class="language-toggle" id="language-toggle" aria-label="Toggle language">
+                    <span class="lang-text" data-en="EN" data-es="ES">EN</span>
+                </button>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span data-en="Hi, I'm" data-es="Hola, soy">Hi, I'm</span>
+                    <span class="highlight" data-en="Gianfranco" data-es="Gianfranco">Gianfranco</span>
+                </h1>
+                <h2 class="hero-subtitle" data-en="Full Stack Web Developer" data-es="Desarrollador Web Full Stack">Full
+                    Stack Web Developer</h2>
+                <p class="hero-description"
+                    data-en="I create beautiful, functional, and user-centered digital experiences. Passionate about clean code and innovative solutions."
+                    data-es="Creo experiencias digitales hermosas, funcionales y centradas en el usuario. Apasionado por el código limpio y soluciones innovadoras.">
+                    I create beautiful, functional, and user-centered digital experiences.
+                    Passionate about clean code and innovative solutions.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" data-en="View My Work" data-es="Ver Mi Trabajo">View My
+                        Work</a>
+                    <a href="#contact" class="btn btn-secondary" data-en="Get In Touch" data-es="Ponte en Contacto">Get
+                        In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <img src="images/profile_photo.jpg" alt="Gianfranco Grenier" class="profile-avatar">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-en="About Me" data-es="Acerca de Mí">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-en="I'm a passionate web developer with a strong foundation in modern web technologies. I love turning complex problems into simple, beautiful, and intuitive solutions."
+                        data-es="Soy un desarrollador web apasionado con una sólida base en tecnologías web modernas. Me encanta convertir problemas complejos en soluciones simples, hermosas e intuitivas.">
+                        I'm a passionate web developer with a strong foundation in modern web technologies.
+                        I love turning complex problems into simple, beautiful, and intuitive solutions.
+                    </p>
+                    <p data-en="When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community."
+                        data-es="Cuando no estoy programando, puedes encontrarme explorando nuevas tecnologías, contribuyendo a proyectos de código abierto o compartiendo conocimientos con la comunidad de desarrolladores.">
+                        When I'm not coding, you can find me exploring new technologies, contributing to open-source
+                        projects,
+                        or sharing knowledge with the developer community.
+                    </p>
+                    <div class="skills">
+                        <h3 data-en="Skills & Technologies" data-es="Habilidades y Tecnologías">Skills & Technologies
+                        </h3>
+                        <div class="skills-grid">
+                            <div class="skill-category">
+                                <h4 data-en="Frontend" data-es="Frontend">Frontend</h4>
+                                <ul>
+                                    <li>HTML5 & CSS3</li>
+                                    <li>JavaScript (ES6+)</li>
+                                    <li>React.js</li>
+                                    <li>Vue.js</li>
+                                    <li>TypeScript</li>
+                                </ul>
+                            </div>
+                            <div class="skill-category">
+                                <h4 data-en="Backend" data-es="Backend">Backend</h4>
+                                <ul>
+                                    <li>Node.js</li>
+                                    <li>Python</li>
+                                    <li>Express.js</li>
+                                    <li>MongoDB</li>
+                                    <li>PostgreSQL</li>
+                                </ul>
+                            </div>
+                            <div class="skill-category">
+                                <h4 data-en="Tools & Others" data-es="Herramientas y Otros">Tools & Others</h4>
+                                <ul>
+                                    <li>Git & GitHub</li>
+                                    <li>Docker</li>
+                                    <li>AWS</li>
+                                    <li>Figma</li>
+                                    <li data-en="Agile/Scrum" data-es="Ágil/Scrum">Agile/Scrum</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title" data-en="Featured Projects" data-es="Proyectos Destacados">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projects/picscrap.png" alt="Picscrap" class="project-placeholder">
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Web scraping page" data-es="Página de Web Scraping">Web Scraping Page</h3>
+                        <p data-en="Web application focused on price comparison across different e-commerce platforms. The system collects real-time information through web scraping, processes the data, and uses language models (OpenAI) to identify and match similar products across different stores."
+                            data-es="Aplicación web orientada a la comparación de precios entre distintas plataformas de e-commerce. El sistema recopila información en tiempo real mediante web scraping, procesa los datos y utiliza modelos de lenguaje (OpenAI) para identificar y correlacionar productos similares entre diferentes tiendas.">
+                            Web application focused on price comparison across different e-commerce platforms. The
+                            system collects real-time information through web scraping, processes the data, and uses
+                            language models (OpenAI) to identify and match similar products across different stores.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">OpenAI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://picscrap-table.vercel.app" class="project-link" target="_blank"
+                                rel="noopener"><i class="fas fa-external-link-alt"></i> <span data-en="Live"
+                                    data-es="En Vivo">Live</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projects/qg.png" alt="Quotation Generator" class="project-placeholder">
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Quotation Generator" data-es="Generador de Cotizaciones">Quotation Generator
+                        </h3>
+                        <p data-en="A responsive quotation generator application with real-time updates and team collaboration features."
+                            data-es="Una aplicación de generador de cotizaciones responsiva con actualizaciones en tiempo real y funciones de colaboración en equipo.">
+                            A responsive quotation generator application with real-time updates and team collaboration
+                            features.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://quotation-generator-orpin.vercel.app" class="project-link" target="_blank"
+                                rel="noopener"><i class="fas fa-external-link-alt"></i> <span data-en="Live"
+                                    data-es="En Vivo">Live</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projects/tg.png" alt="Microsoft Add-In" class="project-placeholder">
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Microsoft Add-In" data-es="Microsoft Add-In">Microsoft Add-In
+                            Visualization Dashboard</h3>
+                        <p data-en="Microsoft Word Add-in for document standardization. Integration with external services such as Microsoft SharePoint and Microsoft Automate."
+                            data-es="Complemento para Microsoft Word (Add-in) para la estandarización de documentos. Integración de servicios externos como Microsoft Sharepoint y Microsoft Automate.">
+                            Microsoft Word Add-in for document standardization. Integration with external services such
+                            as Microsoft SharePoint and Microsoft Automate.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">Postgresql</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://template-generator-add-in.onrender.com" class="project-link"
+                                target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> <span
+                                    data-en="Live" data-es="En Vivo">Live</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title" data-en="Experience" data-es="Experiencia">Experience</h2>
+            <div class="timeline">
+
+
+                <!-- AVATTAR Consultora SPA -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 data-en="Fullstack Developer" data-es="Desarrollador Fullstack">Fullstack Developer</h3>
+                            <span class="company">AVATTAR Consultora SPA</span>
+                            <span class="period" data-en="March 2023 - Present" data-es="Marzo 2023 - Actualidad">March
+                                2023 - Present</span>
+                        </div>
+                        <p data-en="At this company I have worked as a fullstack developer on different projects, among them two major initiatives that integrated cutting-edge technologies to automate processes and improve productivity."
+                            data-es="En esta empresa he trabajado como desarrollador fullstack en diferentes proyectos, entre ellos dos grandes iniciativas que integraron tecnologías de vanguardia para automatizar procesos y mejorar la productividad.">
+                            At this company I have worked as a fullstack developer on different projects, among them two
+                            major initiatives that
+                            integrated cutting-edge technologies to automate processes and improve productivity.
+                        </p>
+
+                        <div class="project-subsection">
+                            <h4 data-en="1. Quality Consulting Web Application"
+                                data-es="1. Aplicación web para asesoramiento de calidad">1. Quality Consulting Web
+                                Application</h4>
+                            <ul>
+                                <li data-en="Focused on backend component development with Spring Boot and PostgreSQL"
+                                    data-es="Me enfoqué en el desarrollo de componentes backend con Spring Boot y PostgreSQL">
+                                    Focused on backend component development with Spring Boot and PostgreSQL</li>
+                                <li data-en="Integrated AI tools like OpenAI and Gemini to automatically generate unit tests, user stories and use cases, significantly increasing QA team productivity"
+                                    data-es="Integré herramientas como OpenAI y Gemini para generar automáticamente test unitarios, historias de usuario y casos de uso, lo que aumentó significativamente la productividad del equipo QA">
+                                    Integrated AI tools like OpenAI and Gemini to automatically generate unit tests,
+                                    user stories and use cases, significantly increasing QA team productivity</li>
+                                <li data-en="Performed integrations with APIs like Jira and Xray, as well as with AWS S3 for document management, bringing automation and centralization of workflows"
+                                    data-es="También realicé la integración con APIs como Jira y Xray, así como con AWS S3 para la gestión de documentos, aportando automatización y centralización de flujos">
+                                    Performed integrations with APIs like Jira and Xray, as well as with AWS S3 for
+                                    document management, bringing automation and centralization of workflows</li>
+                                <li data-en="Worked under Scrum methodology, which allowed me to improve my collaborative work and agile task management skills"
+                                    data-es="Trabajamos bajo metodología Scrum, lo que me permitió mejorar mis habilidades en trabajo colaborativo y gestión ágil de tareas">
+                                    Worked under Scrum methodology, which allowed me to improve my collaborative work
+                                    and agile task management skills</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-subsection">
+                            <h4 data-en="2. Microsoft Word Add-in" data-es="2. Complemento para Microsoft Word">2.
+                                Microsoft Word Add-in</h4>
+                            <ul>
+                                <li data-en="Responsible for fullstack development of an Add-in that helps standardize documents through business rules"
+                                    data-es="Fui responsable del desarrollo fullstack de un Add-in que ayuda a estandarizar documentos mediante reglas de negocio">
+                                    Responsible for fullstack development of an Add-in that helps standardize documents
+                                    through business rules</li>
+                                <li data-en="Integrated with external services like Microsoft SharePoint and Power Automate, enabling intelligent document flows for corporate clients"
+                                    data-es="Se integró con servicios externos como Microsoft SharePoint y Power Automate, lo que permitió crear flujos documentales inteligentes para clientes corporativos">
+                                    Integrated with external services like Microsoft SharePoint and Power Automate,
+                                    enabling intelligent document flows for corporate clients</li>
+                                <li data-en="Used modern technologies like React, Express.js and PostgreSQL"
+                                    data-es="Usé tecnologías como React, Express.js y PostgreSQL">Used modern
+                                    technologies like React, Express.js and PostgreSQL</li>
+                            </ul>
+                        </div>
+
+                        <div class="impact-section">
+                            <strong
+                                data-en="Impact: My work helped automate manual processes, reduce validation times and improve document traceability for corporate clients."
+                                data-es="→ Mi trabajo ayudó a automatizar procesos manuales, reducir tiempos de validación y mejorar la trazabilidad documental para clientes corporativos.">
+                                → My work helped automate manual processes, reduce validation times and improve document
+                                traceability for corporate clients.
+                            </strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PICSLAB Store SPA -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 data-en="Freelance Fullstack Developer" data-es="Desarrollador Fullstack Freelance">
+                                Freelance Fullstack Developer</h3>
+                            <span class="company">PICSLAB Store SPA</span>
+                            <span class="period" data-en="April 2025 - June 2025"
+                                data-es="Abril 2025 - Junio 2025">April 2025 - June 2025</span>
+                        </div>
+                        <p data-en="As a freelancer, I developed a web application for price comparison between different e-commerce platforms, implementing advanced web scraping and AI integration."
+                            data-es="Como freelance, desarrollé una aplicación web para comparar precios entre distintos e-commerce, implementando web scraping avanzado e integración de IA.">
+                            As a freelancer, I developed a web application for price comparison between different
+                            e-commerce platforms, implementing advanced web scraping and AI integration.
+                        </p>
+                        <ul>
+                            <li data-en="Performed custom web scraping to obtain real-time data from multiple e-commerce platforms"
+                                data-es="Realicé web scraping personalizado para obtener datos en tiempo real de múltiples plataformas de e-commerce">
+                                Performed custom web scraping to obtain real-time data from multiple e-commerce
+                                platforms</li>
+                            <li data-en="Integrated OpenAI to establish intelligent relationships between similar products across different stores"
+                                data-es="Integré OpenAI para establecer relaciones inteligentes entre productos similares en distintas tiendas">
+                                Integrated OpenAI to establish intelligent relationships between similar products across
+                                different stores</li>
+                            <li data-en="Used modern technologies like Next.js and Node.js, and optimized queries with PostgreSQL"
+                                data-es="Usé tecnologías modernas como Next.js y Node.js, y optimicé consultas con PostgreSQL">
+                                Used modern technologies like Next.js and Node.js, and optimized queries with PostgreSQL
+                            </li>
+                        </ul>
+
+                        <div class="impact-section">
+                            <strong
+                                data-en="Impact: Successfully built a functional MVP in a short time that allowed the client to validate the business model and attract users interested in the tool."
+                                data-es="→ Logré construir un MVP funcional en corto tiempo que permitió al cliente validar el modelo de negocio y captar usuarios interesados en la herramienta.">
+                                → Successfully built a functional MVP in a short time that allowed the client to
+                                validate the business model and attract users interested in the tool.
+                            </strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-en="Get In Touch" data-es="Ponte en Contacto">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-en="Let's work together!" data-es="¡Trabajemos juntos!">Let's work together!</h3>
+                    <p data-en="I'm always interested in new opportunities and exciting projects. Whether you have a question or just want to say hi, feel free to reach out!"
+                        data-es="Siempre estoy interesado en nuevas oportunidades y proyectos emocionantes. Ya sea que tengas una pregunta o solo quieras saludar, ¡no dudes en contactarme!">
+                        I'm always interested in new opportunities and exciting projects.
+                        Whether you have a question or just want to say hi, feel free to reach out!
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:your.email@example.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            giangrenier18@gmail.com
+                        </a>
+                        <a href="https://www.linkedin.com/in/gianfranco-grenier-429858376" class="contact-link"
+                            target="_blank" rel="noopener">
+                            <i class="fab fa-linkedin"></i>
+                            LinkedIn
+                        </a>
+                        <a href="https://github.com/Grenier8" class="contact-link" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 <span data-en="Gianfranco Grenier" data-es="Gianfranco Grenier">Gianfranco Grenier</span>.
+                <span data-en="All rights reserved." data-es="Todos los derechos reservados.">All rights
+                    reserved.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
